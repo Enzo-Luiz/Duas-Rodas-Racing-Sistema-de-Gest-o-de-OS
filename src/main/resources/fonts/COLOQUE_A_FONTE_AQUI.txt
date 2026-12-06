@@ -1,0 +1,3 @@
+Coloque aqui o arquivo da fonte Burn Speed (Marvadesign), por exemplo: BurnSpeed.ttf
+(baixe no site onde voce pegou o print, extraia o .zip e copie o .ttf ou .otf para esta pasta).
+O sistema detecta sozinho. Sem o arquivo, ele usa a fonte Impact como substituta.
