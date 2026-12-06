@@ -1,5 +1,7 @@
 # Duas Rodas Racing — Sistema de Ordens de Serviço
 
+<img width="640" height="640" alt="948fcdf9-c350-4a4c-b8fb-0af49961f664" src="https://github.com/user-attachments/assets/9161a24c-bca9-4cb5-9f2b-370dd8c9d47e" />
+
 Sistema desktop (Java Swing + MySQL) para controle de ordens de serviço de uma oficina de motos.
 Projeto acadêmico em grupo — Unirios.
 
